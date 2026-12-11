@@ -1,0 +1,8 @@
+
+State Machine - |ECE_287_Project|user_input:controls|state
+Name state.CHECK state.DST state.SRC state.IDLE state.APPLY 
+state.IDLE 0 0 0 0 0 
+state.SRC 0 0 1 1 0 
+state.DST 0 1 0 1 0 
+state.CHECK 1 0 0 1 0 
+state.APPLY 0 0 0 1 1 
